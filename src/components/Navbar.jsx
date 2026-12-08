@@ -97,6 +97,7 @@ export default function Navbar() {
                 <svg onClick={menuButton} className="icon | hidden w-[21px] h-[22px] " id='close-icon'>
                     <use xlinkHref="/img/menu-icons.svg#close-icon"></use>
                 </svg>
+                
                 <svg onClick={menuButton} className="icon | w-[21px] h-[22px] " id='burger-icon'>
                     <use xlinkHref="/img/menu-icons.svg#burger-icon"></use>
                 </svg>
