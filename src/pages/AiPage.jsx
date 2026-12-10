@@ -105,7 +105,7 @@ export default function AiPage() {
 
             const response = await ai.models.generateContent({
                 model: "gemini-3.5-flash-lite",
-                content: `<customer_message> ${userMessage} </customer_message>`,
+                contents: `<customer_message> ${userMessage} </customer_message>`,
                 config: {
                     systemInstruction: CUSTOMER_SYSTEM_INSTRUCTION,
                 },
