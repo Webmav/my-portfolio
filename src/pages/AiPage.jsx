@@ -103,6 +103,8 @@ export default function AiPage() {
                 return setResponse("A valid 'message' string is required")
             }
 
+            setResponse("Thinking...")
+
             const response = await ai.models.generateContent({
                 model: "gemini-3.5-flash-lite",
                 contents: `<customer_message> ${userMessage} </customer_message>`,
