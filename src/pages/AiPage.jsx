@@ -97,15 +97,36 @@ export default function AiPage() {
 
     async function run() {
         try {
+            const userMessage = message.message;
+
+            if (!userMessage || typeof userMessage !== "string" ) {
+                return setResponse("A valid 'message' string is required")
+            }
+
             const response = await ai.models.generateContent({
-                model: "gemini-3.5-flash-lite",
-                contents: message,
+                model: "",
+                content: `<customer_message> ${userMessage} </customer_message>`,
+                config: {
+                    systemInstruction: CUSTOMER_SYSTEM_INSTRUCTION,
+                },
             })
+
             setResponse(response.text)
-        } catch(error) {
-            console.log(error)
-            setResponse("Server is overloaded. Please try again after some time")
+        } catch(err) {
+            console.error("Support chat error", err)
+            setResponse("Something went wrong, please try again later.")
         }
+
+        // try {
+        //     const response = await ai.models.generateContent({
+        //         model: "gemini-3.5-flash-lite",
+        //         contents: message,
+        //     })
+        //     setResponse(response.text)
+        // } catch(error) {
+        //     console.log(error)
+        //     setResponse("Server is overloaded. Please try again after some time")
+        // }
         
         return;
     }
