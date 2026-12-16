@@ -31,11 +31,11 @@
             {
                 "title" : "AI Chat widget",
                 "category" : "AI & Api",
-                "imgSrc" : " ",
-                "webImgSrc" : " ",
+                "imgSrc" : "/img/ai_chat_portrait_showcase.svg",
+                "webImgSrc" : "/img/ai_chat_cover_landscape.svg",
                 "liveLink": "https://react-chat-widget-one.vercel.app",
                 "githubLink": "https://github.com/Webmav/react-chat-widget.git",
-                "description" : " "
+                "description" : "A friendly AI chatbot where you type a message and get instant replies from Google Gemini, with chat history remembered during your session."
             }
         ]
 }

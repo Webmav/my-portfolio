@@ -13,6 +13,8 @@ export default function ProjectPage() {
                 <ProjectCard projectNumber={'1'} />
 
                 <ProjectCard projectNumber={'2'} />
+
+                <ProjectCard projectNumber={'3'} />
             </div>
         </div>
     )
