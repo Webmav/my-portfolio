@@ -36,7 +36,7 @@ export default function Projects() {
                 <NavLink
                     to='/projects'
                     >
-                    <ProjectCard2 isBaseWidth={1250} isAspectRatio={2.45} isGap={15} isAutoplayDelay={2250} pOneImg={`${projects[0].webImgSrc}`} pTwoImg={`${projects[1].webImgSrc}`} pThreeImg={`${projects[2].webImgSrc}`}/>
+                    <ProjectCard2 isBaseWidth={1250} isAspectRatio={2.45} isGap={15} isAutoplayDelay={2250} pOneImg={`${projects[0].webImgSrc}`} pTwoImg={`${projects[1].webImgSrc}`} pThreeImg={`${projects[2].webImgSrc}`} pFourImg={`${projects[3].webImgSrc}`}/>
                 </NavLink>
             </div>
 

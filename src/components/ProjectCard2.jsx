@@ -3,7 +3,7 @@ import { NavLink } from 'react-router-dom'
 import Carousel from './Carousel';
 import { projects } from '../json/project.json';
 
-export default function ProjectCard2({ isBaseWidth, isAspectRatio, isGap, isRadius, isAutoplayDelay, pOneImg = `${projects[0].webImgSrc}`, pTwoImg = `${projects[1].webImgSrc}`, pThreeImg = `${projects[2].webImgSrc}`, pFourImg = `${projects[3].webImgSrc}` }) {
+export default function ProjectCard2({ isBaseWidth, isAspectRatio, isGap, isRadius, isAutoplayDelay, pOneImg = `${projects[0].imgSrc}`, pTwoImg = `${projects[1].imgSrc}`, pThreeImg = `${projects[2].imgSrc}`, pFourImg = `${projects[3].imgSrc}` }) {
     const items = [
         {title: `${projects[0].title}`, description: `${projects[0].description}`, image: pOneImg},
         {title: `${projects[1].title}`, description: `${projects[1].description}`, image: pTwoImg},
