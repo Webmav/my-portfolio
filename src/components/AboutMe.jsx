@@ -16,12 +16,6 @@ export default function AboutMe() {
             </p>
 
             <img 
-                className="max-w-[150px] max-h-[150px] mbs-[20px] md:hidden" 
-                src="/img/about-photo.png" 
-                alt="" 
-            />
-
-            <img 
                 className="max-w-[213px] max-h-[114px] mbs-[36px] md:hidden" 
                 src="/img/graph-thing.png" 
                 alt="" 

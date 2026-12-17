@@ -17,7 +17,7 @@ export default function Hero() {
             <img 
                 id='hero-photo' 
                 className='md:hidden max-w-[150px] max-h-[150px] justify-content-center self-center' 
-                src="/img/hero-photo.png" 
+                src="/img/hero-photo.svg" 
                 alt="" 
             />
 
