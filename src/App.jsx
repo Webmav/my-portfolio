@@ -15,6 +15,7 @@ import ContactPage from './pages/ContactPage';
 import NotFoundPage from "./pages/NotFoundPage";
 import Footer from './components/Footer';
 import ServicePage from './pages/ServicesPage';
+import AiPage from './pages/AiPage';
 
 export default function App() {
   return(
@@ -29,7 +30,8 @@ export default function App() {
               <Route path="/about" element={<AboutPage />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/services" element={<ServicePage />} />
-
+              <Route path='/ai' element={<AiPage />} />
+ 
               <Route path="*" element={<NotFoundPage />}/>
           </Routes>
 

@@ -11,7 +11,7 @@ export default function Footer() {
 
     return(
         <>
-            <footer className='flex flex-col min-h-[313px] items-center justify-center gap-[25px] md:gap-[50px]'>
+            <footer className='flex flex-col min-h-[200px] items-center justify-center gap-[25px] md:gap-[50px]'>
 
                 <NavLink
                     to='/'>
@@ -20,7 +20,7 @@ export default function Footer() {
                     </svg>
                 </NavLink>
 
-                <ul className="flex gap-[10px] md:gap-[55px] max-md:flex-col max-md:items-center justify-center">
+                {/* <ul className="flex gap-[10px] md:gap-[55px] max-md:flex-col max-md:items-center justify-center">
                     <NavLink 
                         to="/">
                         <li>Home</li>
@@ -71,7 +71,7 @@ export default function Footer() {
                             <use xlinkHref="/img/social-icon-s.svg#linkedin-svgrepo-com"></use>
                         </svg>
                     </NavLink>
-                </div>
+                </div> */}
 
             </footer>
             <FooterCopyright />
