@@ -1,13 +1,26 @@
+import { useState } from 'react';
+import Skeleton from 'react-loading-skeleton';
+import 'react-loading-skeleton/dist/skeleton.css'
+
 export default function AboutPage() {
+    const [imageIsLoaded, setImageIsLoaded] = useState(false)
+
     return(
         <div className="flex justify-center items-center mx-[25px] md:mx-[100px] my-[35px] md:my-[65px]">
             <div className="">
                 <div className="flex max-md:flex-col max-md:items-center max-md:mx-auto md:gap-[50px] md:items-center">
+                    {!imageIsLoaded && <Skeleton
+                        containerClassName="shrink-0 w-[225px] md:w-[300px]"
+                        className="h-[315px] md:h-[420.12px]"
+                        borderRadius={25}
+                    />}
+
                     <img 
-                        className="max-w-[100%] max-h-[100%] w-[225px] md:w-[300px] rounded-[25px] shadow-[0rem_1rem_3.5rem_-1rem_gray]"
                         src="/img/munawar-ali-cropped.jpg" 
+                        onLoad={ () => { setImageIsLoaded(true) } }
+                        className={`max-w-[100%] max-h-[100%] w-[225px] md:w-[300px] rounded-[25px] shadow-[0rem_1rem_3.5rem_-1rem_gray] ${ imageIsLoaded ? "block" : "hidden"}`}
                         alt="none" 
-                    />
+                    /> 
 
                     <div className="max-md:flex max-md:flex-col max-md:items-center max-md:my-[32px] max-md:gap-[12px]">
                         <h1 className="font-bold text-[16px] md:text-[24px] text-indigo-700">ABOUT ME</h1>
