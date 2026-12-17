@@ -134,7 +134,7 @@ export default function AiPage() {
     }
 
     return(
-        <div className="min-h-[515px] flex flex-col items-center justify-center gap-[14px]">
+        <div className="min-h-[515px] flex flex-col items-center justify-center gap-[14px] bg-white">
             <input
                 className='border border-black px-3 py-1 min-w-[250px] text-center' 
                 value={message.message}

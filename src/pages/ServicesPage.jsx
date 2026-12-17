@@ -1,6 +1,6 @@
 export default function ServicesPage() {
     return(
-        <div className="px-[25px] md:px-[184px] py-[25px] md:py-[100px] md:pb-[150px]">
+        <div className="px-[25px] md:px-[184px] py-[25px] md:py-[100px] md:pb-[150px] bg-white">
             <div className="flex flex-col max-md:items-center gap-[12px] pt-[12.5px] ">
                 <h1 className="text-[16px] md:text-[20px] text-indigo-700">SERVICES</h1>
                 

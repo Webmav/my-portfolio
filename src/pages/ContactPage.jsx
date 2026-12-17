@@ -14,7 +14,7 @@ export default function ContactPage() {
     const message = `https://wa.me//971583070144?text=Hi, I am ${name} and you can contact me at ${contact}. My business is : ${description}`
 
     return(
-        <div className="px-[25px] md:px-[185px] py-[25px] md:py-[100px] md:pb-[150px] ">
+        <div className="px-[25px] md:px-[185px] py-[25px] md:py-[100px] md:pb-[150px] bg-white">
             <div className="flex flex-col max-md:items-center gap-[12px]">
                 <h1 className="text-[16px] md:text-[20px] text-indigo-700">CONTACT</h1>
 

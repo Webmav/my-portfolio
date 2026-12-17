@@ -1,5 +1,9 @@
 @import 'tailwindcss';
 
+body {
+    background-color: var(--clr-footer);
+}
+
 /* -------------------------- */
 
 :root {

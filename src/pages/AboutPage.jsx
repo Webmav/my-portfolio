@@ -6,7 +6,7 @@ export default function AboutPage() {
     const [imageIsLoaded, setImageIsLoaded] = useState(false)
 
     return(
-        <div className="flex justify-center items-center mx-[25px] md:mx-[100px] my-[35px] md:my-[65px]">
+        <div className="flex justify-center items-center px-[25px] md:px-[100px] py-[35px] md:py-[65px] bg-white">
             <div className="">
                 <div className="flex max-md:flex-col max-md:items-center max-md:mx-auto md:gap-[50px] md:items-center">
                     {!imageIsLoaded && <Skeleton
