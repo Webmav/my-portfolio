@@ -4,7 +4,7 @@ import {
   createRoutesFromElements,
   RouterProvider
 } from 'react-router-dom';
-
+import { SkeletonTheme } from 'react-loading-skeleton';
 import { SpeedInsights } from '@vercel/speed-insights/react'
 import { Analytics } from '@vercel/analytics/react'
 
@@ -35,7 +35,9 @@ export default function App() {
 
   return (
   <>
-    <RouterProvider router={router} />
+    <SkeletonTheme baseColor='#313131' highlightColor='#525252'>
+      <RouterProvider router={router} />
+    </SkeletonTheme>
 
     <Analytics />
     <SpeedInsights />
