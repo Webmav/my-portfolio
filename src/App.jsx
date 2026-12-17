@@ -1,7 +1,8 @@
 import { 
   Route, 
-  BrowserRouter as Router, 
-  Routes
+  createBrowserRouter,
+  createRoutesFromElements,
+  RouterProvider
 } from 'react-router-dom';
 
 import { SpeedInsights } from '@vercel/speed-insights/react'
@@ -18,27 +19,27 @@ import ServicePage from './pages/ServicesPage';
 import AiPage from './pages/AiPage';
 
 export default function App() {
-  return(
-        <Router>
-          {/* <marquee>Hi</marquee> */}
+  const router = createBrowserRouter(
+    createRoutesFromElements(
+      <Route path="/" element={<MainLayout />} >
+        <Route path="/" element={<HomePage />}/>
+        <Route path="/projects" element={<ProjectPage />} />
+        <Route path="/about" element={<AboutPage />} />
+        <Route path="/contact" element={<ContactPage />} />
+        <Route path="/services" element={<ServicePage />} />
+        <Route path='/ai' element={<AiPage />} />
 
-          <MainLayout />
-
-          <Routes>
-              <Route path="/" element={<HomePage />}/>
-              <Route path="/projects" element={<ProjectPage />} />
-              <Route path="/about" element={<AboutPage />} />
-              <Route path="/contact" element={<ContactPage />} />
-              <Route path="/services" element={<ServicePage />} />
-              <Route path='/ai' element={<AiPage />} />
- 
-              <Route path="*" element={<NotFoundPage />}/>
-          </Routes>
-
-          <Analytics />
-          <SpeedInsights />
-
-          <Footer />
-        </Router> 
+        <Route path="*" element={<NotFoundPage />}/>
+      </Route>
+    )
   )
+
+  return (
+  <>
+    <RouterProvider router={router} />
+
+    <Analytics />
+    <SpeedInsights />
+  </>
+  ) 
 }

@@ -43,7 +43,8 @@ export default function Projects() {
         {/* For small screen sizes */}
             <div className='flex justify-center mt-[15px] md:mt-[33px] mx-[5px] sm:gap-[33px] shrink-0 md:hidden' id='project-wrapper'>
                 <NavLink
-                    to='/projects'
+                    to='/projects' 
+                    
                 >
                     <ProjectCard2 isBaseWidth={250} isAspectRatio={.75} isGap={12} isRadius={15} isAutoplayDelay={3000}/>
                 </NavLink>
