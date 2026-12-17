@@ -25,22 +25,31 @@ export default function ContactPage() {
 
             <div className="flex max-md:flex-col pt-[24px] md:pt-[62.5px]">
                 <div className="md:mr-[36px] flex flex-col  gap-[12px] md:gap-[24px] ">
-                    <div className="border border-gray-300 rounded-[12px] px-[12px] md:px-[24px] py-[14px] md:py-[24px] bg-indigo-600 text-white w-full md:w-[475px] ">
+                    <a
+                        href="https://wa.me/919961313991?text=Hi, I would like to know more about your offer."
+                        className="rounded-[12px] px-[12px] md:px-[24px] py-[14px] md:py-[24px] bg-indigo-600 text-white w-full md:w-[475px] hover:shadow-[0rem_0rem_1.5rem_black]"
+                    >
                         <h1 className="text-[16px] md:text-[18px] text-white ">WhatsApp (fastest)</h1>
-                        <h3 className="text-[16px] md:text-[24px] text-white">+971 58 307 0144</h3>
-                    </div>
+                        <h3 className="text-[16px] md:text-[24px] text-white">+91 99613 13991</h3>
+                    </a>
 
-                    <div className="border border-gray-300 rounded-[12px] px-[12px] md:px-[24px] py-[14px] md:py-[24px] w-full md:w-[475px] ">
+                    <a 
+                        href="tel:919961313991"
+                        className="border border-gray-300 rounded-[12px] px-[12px] md:px-[24px] py-[14px] md:py-[24px] w-full md:w-[475px] hover:shadow-[0rem_0rem_1.5rem_black]"
+                    >
                         <h1 className="text-[16px] md:text-[18px] text-indigo-600 ">Phone</h1>
                         <h3 className="text-[16px] md:text-[24px] text-black">+91 99613 13991</h3>
-                    </div>
+                    </a>
 
-                    <div className="border border-gray-300 rounded-[12px] px-[12px] md:px-[24px] py-[14px] md:py-[24px] w-full md:w-[475px] ">
+                    <a 
+                        href='mailto:webmav07@gmail.com?subject=Hi, I would like to know more about your offer.'
+                        className="border border-gray-300 rounded-[12px] px-[12px] md:px-[24px] py-[14px] md:py-[24px] w-full md:w-[475px] hover:shadow-[0rem_0rem_1.5rem_black]"
+                    >
                         <h1 className="text-[16px] md:text-[18px] text-indigo-600 ">Email</h1>
                         <h3 className="text-[16px] md:text-[24px] text-black">webmav07@gmail.com</h3>
-                    </div>
+                    </a>
 
-                    <div className="border border-gray-300 rounded-[12px] px-[12px] md:px-[24px] py-[14px] md:py-[24px] w-full md:w-[475px] ">
+                    <div className="border border-gray-300 rounded-[12px] px-[12px] md:px-[24px] py-[14px] md:py-[24px] w-full md:w-[475px]">
                         <h1 className="text-[16px] md:text-[18px] text-indigo-600 ">Based in</h1>
                         <h3 className="text-[16px] md:text-[24px] text-black">Kerala, India</h3>
                     </div>
