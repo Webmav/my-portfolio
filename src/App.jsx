@@ -14,7 +14,6 @@ import AboutPage from "./pages/AboutPage";
 import ProjectPage from './pages/ProjectPage';
 import ContactPage from './pages/ContactPage';
 import NotFoundPage from "./pages/NotFoundPage";
-import Footer from './components/Footer';
 import ServicePage from './pages/ServicesPage';
 import AiPage from './pages/AiPage';
 

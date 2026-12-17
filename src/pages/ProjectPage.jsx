@@ -7,7 +7,7 @@ export default function ProjectPage() {
                 <h1 className="my-[12.5px] md:my-[25px] font-bold text-[25px] md:text-[50px] text-indigo-700">Projects</h1>
             </div>
 
-            <div className='flex flex-wrap justify-center sm:gap-[33px] shrink-0' id='project-wrapper'>
+            <div className='flex flex-wrap justify-center gap-[33px] shrink-0' id='project-wrapper'>
                 <ProjectCard projectNumber={'0'} />
 
                 <ProjectCard projectNumber={'1'} />
