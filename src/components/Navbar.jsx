@@ -76,6 +76,17 @@ export default function Navbar() {
 
                 <NavLink 
                     className={LinkClass}
+                    to="/packages">
+                    <li 
+                        className='md:text-[20px] md:text-white active:text-gray-300' 
+                        onClick={menuButton}
+                    >
+                            Packages
+                    </li>
+                </NavLink>
+
+                <NavLink 
+                    className={LinkClass}
                     to="/contact">
                     <li 
                         className='md:text-[20px] md:text-white active:text-gray-300' 
