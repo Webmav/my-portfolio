@@ -1,7 +1,7 @@
-import AboutMe from "../components/AboutMe";
-import Contact from "../components/Contact";
-import Hero from "../components/Hero";
-import Projects from "../components/Projects";
+import AboutMe from "../components/homepage-components/AboutMe";
+import Contact from "../components/homepage-components/Contact";
+import Hero from "../components/homepage-components/Hero";
+import Projects from "../components/homepage-components/Projects";
 // import Services from "../components/Services";
 
 export default function HomePage() {

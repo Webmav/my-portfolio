@@ -1,8 +1,8 @@
 import { NavLink } from 'react-router-dom';
 
-import { projects } from '../json/project.json'
-import ProjectCard from './ProjectCard';
-import ProjectCard2 from './ProjectCard2';
+import { projects } from '../../json/project.json'
+import ProjectCard from '../ProjectCard';
+import ProjectCard2 from '../ProjectCard2';
 
 export default function Projects() {
     function ProjectArrows() {
