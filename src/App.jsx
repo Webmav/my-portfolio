@@ -16,6 +16,7 @@ import ContactPage from './pages/ContactPage';
 import NotFoundPage from "./pages/NotFoundPage";
 import ServicePage from './pages/ServicesPage';
 import AiPage from './pages/AiPage';
+import PackagesPage from './pages/PackagesPage';
 
 export default function App() {
   const router = createBrowserRouter(
@@ -27,6 +28,7 @@ export default function App() {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/services" element={<ServicePage />} />
         <Route path='/ai' element={<AiPage />} />
+        <Route path='/packages' element={<PackagesPage />} />
 
         <Route path="*" element={<NotFoundPage />}/>
       </Route>
