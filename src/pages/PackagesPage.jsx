@@ -3,7 +3,154 @@ import TempOffer from "../components/packagespage-components/tempOffer"
 export default function PackagesPage() {
     return(
         <div className="min-h-[562.5px] md:min-h-[450px] bg-white">
-            Hi
+            <div>
+                <h1>Get your Kerala business found online</h1>
+                <h3>Simple, fast websites for restaurants and shops – with online orders, a contact button that opens WhatsApp, and hosting taken care of.</h3>
+
+                <div>
+                    <button>
+                        Get my free mockup
+                    </button>
+
+                    <button>
+                        See packages
+                    </button>
+                </div>
+
+                <ul>
+                    <li>Hosting handled</li>
+                    <li>Domain registered for you</li>
+                    <li>WhatsApp, phone & email contact</li>
+                    <li>Works great on mobile</li>
+                </ul>
+            </div>
+
+            <div>
+                <h1>Pick the package that fits</h1>
+                <h2>One-time prices. Domain and hosting for year 1 are included in every package.</h2>
+
+                <div>
+                    <div>
+                        <h1>Launch</h1>
+                        <h2>Get found online</h2>
+                        <h1>₹3,999</h1>
+                        <h3>one-time</h3>
+
+                        <ul>
+                            <li>1-page website</li>
+                            <li>WhatsApp, phone & email buttons</li>
+                            <li>Domain & hosting for year 1</li>
+                            <li>1 round of changes after launch (up to 5 text or photo edits within 7 days)</li>
+                            <li>Free homepage mockup</li>
+                        </ul>
+
+                        <button>Choose Launch</button>
+                    </div>
+                    
+                    <div>
+                        <h2>MOST POPULAR</h2>
+
+                        <h1>Grow</h1>
+                        <h2>Get customers ordering</h2>
+                        <h1>₹7,499</h1>
+                        <h3>one-time</h3>
+
+                        <ul>
+                            <li>Everything in Launch, plus:</li>
+                            <li>Up to 3 pages</li>
+                            <li>Online order taking</li>
+                            <li>Contact form that sends to your email</li>
+                            <li>Google Maps location</li>
+                            <li>Basic photo gallery</li>
+                            <li>2 rounds of changes after launch</li>
+                        </ul>
+
+                        <button>Choose Grow</button>
+                    </div>
+
+                    <div>
+                        <h1>Thrive</h1>
+                        <h2>The full service</h2>
+                        <h1>₹11,999</h1>
+                        <h3>one-time</h3>
+
+                        <ul>
+                            <li>Everything in Grow, plus:</li>
+                            <li>Full photo gallery</li>
+                            <li>Printable QR code linking to your site</li>
+                            <li>WhatsApp “Order now” button with a pre-filled message</li>
+                            <li>Google Business listing setup help</li>
+                            <li>1 month of free updates after launch</li>
+                        </ul>
+
+                        <button>Choose Thrive</button>
+                    </div>
+                </div>
+
+                <div>
+                    <div>
+                        <h1>₹500/month</h1>
+                        <h2>Care Basic (optional): up to 3 small updates a month, quick fixes, WhatsApp replies within 2 working days.</h2>
+                    </div>
+
+                    <div>
+                        <h1>₹1,500/month</h1>
+                        <h2>Care Plus (optional): up to 10 updates a month incl. menu and offers, fixes, site health checks, priority replies.</h2>
+                    </div>
+
+                    <div>
+                        <h1>₹1,999/year</h1>
+                        <h2>Flat yearly renewal for domain & hosting, from year 2. Year 1 is included.</h2>
+                    </div>
+
+                    <div>
+                        <h1>₹0</h1>
+                        <h2>Homepage mockup, sent within two weeks. See it first, then pick a package.</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h1>How it works</h1>
+                <h2>Three steps, and WhatsApp is all you need.</h2>
+
+                <div>
+                    <div>
+                       <h1>1</h1>             
+                       <h2>Message me</h2>
+                       <h3>Tell me about your shop or restaurant on WhatsApp.</h3>
+                    </div>
+
+                    <div>
+                        <h1>2</h1>
+                        <h2>See your mockup</h2>
+                        <h3>A free homepage design within two weeks.</h3>
+                    </div>
+
+                    <div>
+                        <h1>3</h1>
+                        <h2>Pick & go live</h2>
+                        <h3>Choose a package. We design, build and test your site, then it goes live.</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h1>Built in Kerala, for Kerala</h1>
+                <h3>Beacon Web Studio helps local businesses get found and grow. Kerala is home, and I want every good shop and restaurant here to have a proper online presence.</h3>
+                <h3>Prefer to talk? WhatsApp is fastest, and I'm happy to meet in person too.</h3>
+            </div>
+
+            <div>
+                <h1>Ready to see your website?</h1>
+                <h3>Your free homepage mockup is one message away.</h3>
+
+                <button>Chat on WhatsApp</button>
+            </div>
+
+            <div>
+                <h3>Beacon Web Studio · 9961313991 · webmav07@gmail.com</h3>
+            </div>
         </div>
     )
 }
