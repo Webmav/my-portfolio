@@ -12,7 +12,7 @@ export default function MainLayout() {
             { location.pathname.endsWith('/packages') ? <TempOffer /> : null }
             <Navbar />
             <Outlet />
-            <Footer />
+            { location.pathname.endsWith('/packages') ? null : <Footer /> }
 
             <ScrollRestoration />
         </>
