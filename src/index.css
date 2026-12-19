@@ -3,7 +3,7 @@
 /* -------------------------- */
 
 :root {
-    --ff-primary: 'Alatsi', sans-serif;
+    --ff-primary: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
     --clr-primary-50: rgb(255, 244, 200);
     --clr-primary-400: rgb(255, 204, 0);

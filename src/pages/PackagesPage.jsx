@@ -1,4 +1,4 @@
-import TempOffer from "../components/packagespage-components/tempOffer"
+import TempOffer from "../components/packagespage-components/TempOffer"
 
 export default function PackagesPage() {
     return(
@@ -17,13 +17,14 @@ export default function PackagesPage() {
                     </button>
                 </div>
 
-                <ul>
-                    <li>Hosting handled</li>
-                    <li>Domain registered for you</li>
-                    <li>WhatsApp, phone & email contact</li>
-                    <li>Works great on mobile</li>
-                </ul>
             </div>
+
+            <ul>
+                <li>Hosting handled</li>
+                <li>Domain registered for you</li>
+                <li>WhatsApp, phone & email contact</li>
+                <li>Works great on mobile</li>
+            </ul>
 
             <div>
                 <h1>Pick the package that fits</h1>

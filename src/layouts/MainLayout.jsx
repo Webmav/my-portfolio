@@ -2,7 +2,7 @@ import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
 
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
-import TempOffer from '../components/packagespage-components/tempOffer';
+import TempOffer from '../components/packagespage-components/TempOffer';
 
 export default function MainLayout() {
     const location = useLocation();
