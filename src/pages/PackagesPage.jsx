@@ -2,22 +2,38 @@ import TempOffer from "../components/packagespage-components/TempOffer"
 
 export default function PackagesPage() {
     return(
-        <div className="min-h-[562.5px] md:min-h-[450px] bg-white">
-            <div>
-                <h1>Get your Kerala business found online</h1>
-                <h3>Simple, fast websites for restaurants and shops – with online orders, a contact button that opens WhatsApp, and hosting taken care of.</h3>
+        <div className="flex flex-col items-center mx-auto max-w-[970px] md:max-w-[970px] min-h-[562.5px] md:min-h-[450px] bg-white">
+            <div className="flex flex-col items-center mx-auto px-[0px] py-[64px] text-center ">
+                <h1 className="text-[54px] font-bold"><span className="text-gray-700">Get your Kerala business</span> <span className="text-indigo-600">found online</span></h1>
+                <h3 className="text-[18px] max-w-[600px] pt-[10px] py-[20px] text-gray-600">Simple, fast websites for restaurants and shops – with online orders, a contact button that opens WhatsApp, and hosting taken care of.</h3>
 
-                <div>
-                    <button>
+                <div className="flex gap-[15px] ">
+                    <button
+                        className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] "
+                    >
                         Get my free mockup
                     </button>
 
-                    <button>
+                    <button
+                        className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] "
+                    >
                         See packages
                     </button>
                 </div>
 
             </div>
+
+
+
+
+
+
+
+
+
+
+
+
 
             <ul>
                 <li>Hosting handled</li>
