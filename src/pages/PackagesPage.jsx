@@ -3,7 +3,7 @@ import TempOffer from "../components/packagespage-components/TempOffer"
 export default function PackagesPage() {
     return(
         <div className="flex flex-col items-center mx-auto max-w-[970px] md:max-w-[970px] min-h-[562.5px] md:min-h-[450px] bg-white">
-            <div className="flex flex-col items-center mx-auto px-[0px] py-[64px] text-center ">
+            <div className="flex flex-col items-center mx-auto px-[0px] pt-[64px] text-center ">
                 <h1 className="text-[54px] font-bold"><span className="text-gray-700">Get your Kerala business</span> <span className="text-indigo-600">found online</span></h1>
                 <h3 className="text-[18px] max-w-[600px] pt-[10px] py-[20px] text-gray-600">Simple, fast websites for restaurants and shops – with online orders, a contact button that opens WhatsApp, and hosting taken care of.</h3>
 
@@ -24,23 +24,30 @@ export default function PackagesPage() {
             </div>
 
 
+            <ul className="flex pb-[64px] gap-[15px]">
+                <li className="text-gray-600 ">
+                    <span className="text-center text-[85px] text-yellow-400 h-[2px]">.</span> <span className="text-black font-bold">Hosting</span> handled
+                </li>
 
+                <li className="text-gray-600 ">
+                    <span className="text-center text-[85px] text-yellow-400 h-[2px]">.</span> <span className="text-black font-bold">Domain</span> registered for you
+                </li>
 
+                <li className="text-gray-600 ">
+                    <span className="text-center text-[85px] text-yellow-400 h-[2px]">.</span> <span className="text-black font-bold">WhatsApp</span>, phone & email contact
+                </li>
 
-
-
-
-
-
-
-
-
-            <ul>
-                <li>Hosting handled</li>
-                <li>Domain registered for you</li>
-                <li>WhatsApp, phone & email contact</li>
-                <li>Works great on mobile</li>
+                <li className="text-gray-600 ">
+                    <span className="text-center text-[85px] text-yellow-400 h-[2px]">.</span> Works great on <span className="text-black font-bold">mobile</span>
+                </li>
             </ul>
+
+
+
+
+
+
+
 
             <div>
                 <h1>Pick the package that fits</h1>
