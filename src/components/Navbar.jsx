@@ -18,7 +18,7 @@ export default function Navbar() {
     }
 
     return(
-        <nav className='flex pl-[22px] pr-[30px] md:px-[65px] pbs-[28px] pbe-[14px] md:py-[30px] justify-between w-full'>
+        <nav className='flex justify-between w-full h-[60px]'>
             <NavLink 
                 className={LinkClass}
                 to="/"> 
