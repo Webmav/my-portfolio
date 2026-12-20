@@ -275,16 +275,18 @@ export default function PackagesPage() {
             </div>
 
 
-
-
-
-
-
-            <div className="pt-[150px] ">
-                <h1>Built in Kerala, for Kerala</h1>
-                <h3>Beacon Web Studio helps local businesses get found and grow. Kerala is home, and I want every good shop and restaurant here to have a proper online presence.</h3>
-                <h3>Prefer to talk? WhatsApp is fastest, and I'm happy to meet in person too.</h3>
+            <div className="flex flex-col text-center items-center rounded-[32.5px] mt-[102px] border border-gray-200 w-[940px] h-[275px] ">
+                <h1 className="pt-[40px] font-bold text-[37px] text-gray-700 ">Built in Kerala, for Kerala</h1>
+                <h3 className="max-w-[650px] text-[17.95px] pt-[12px] text-gray-700">Beacon Web Studio helps local businesses get found and grow. Kerala is home, and I want every good shop and restaurant here to have a proper online presence.</h3>
+                <h3 className="text-gray-700 text-[16.95px] pt-[12px]">Prefer to talk? WhatsApp is fastest, and I'm happy to meet in person too.</h3>
             </div>
+
+
+
+
+
+
+
 
             <div>
                 <h1>Ready to see your website?</h1>
