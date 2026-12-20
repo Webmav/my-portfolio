@@ -205,28 +205,56 @@ export default function PackagesPage() {
                     </div>
                 </div>
 
-                <div>
-                    <div>
-                        <h1>₹500/month</h1>
-                        <h2>Care Basic (optional): up to 3 small updates a month, quick fixes, WhatsApp replies within 2 working days.</h2>
+
+
+
+                <div className="flex pt-[20px] gap-[16px]">
+                    <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
+                        <h1 className="text-[14px] ">
+                            <span className="font-bold text-[22px] ">₹500</span>/month
+                        </h1>
+
+                        <h2 className="text-[13.5px] leading-[24px] text-gray-500">
+                            <span className="font-bold">Care Basic</span> (optional): up to 3 small updates a month, quick fixes, WhatsApp replies within 2 working days.
+                        </h2>
                     </div>
 
-                    <div>
-                        <h1>₹1,500/month</h1>
-                        <h2>Care Plus (optional): up to 10 updates a month incl. menu and offers, fixes, site health checks, priority replies.</h2>
+                    <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
+                        <h1 className="text-[14px] ">
+                            <span className="font-bold text-[22px] ">₹1,500</span>/month
+                        </h1>
+
+                        <h2 className="text-[13.5px] leading-[24px] text-gray-500">
+                            <span className="font-bold">Care Plus</span> (optional): up to 10 updates a month incl. menu and offers, fixes, site health checks, priority replies.
+                        </h2>
                     </div>
 
-                    <div>
-                        <h1>₹1,999/year</h1>
-                        <h2>Flat yearly renewal for domain & hosting, from year 2. Year 1 is included.</h2>
+                    <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
+                        <h1 className="text-[14px] ">
+                            <span className="font-bold text-[22px] ">₹1,999</span>/year
+                        </h1>
+
+                        <h2 className="text-[13.5px] leading-[24px] text-gray-500">
+                            Flat yearly renewal for domain & hosting, from year 2. Year 1 is included.
+                        </h2>
                     </div>
 
-                    <div>
-                        <h1>₹0</h1>
-                        <h2>Homepage mockup, sent within two weeks. See it first, then pick a package.</h2>
+                    <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
+                        <h1 className="text-[14px] ">
+                            <span className="font-bold text-[22px] ">₹0</span>
+                        </h1>
+
+                        <h2 className="text-[13.5px] leading-[24px] text-gray-500">
+                            Homepage mockup, sent within two weeks. See it first, then pick a package.
+                        </h2>
                     </div>
                 </div>
             </div>
+
+
+
+
+
 
             <div>
                 <h1>How it works</h1>
