@@ -274,30 +274,20 @@ export default function PackagesPage() {
                 </div>
             </div>
 
-
             <div className="flex flex-col text-center items-center rounded-[32.5px] mt-[102px] border border-gray-200 w-[940px] h-[275px] ">
                 <h1 className="pt-[40px] font-bold text-[37px] text-gray-700 ">Built in Kerala, for Kerala</h1>
                 <h3 className="max-w-[650px] text-[17.95px] pt-[12px] text-gray-700">Beacon Web Studio helps local businesses get found and grow. Kerala is home, and I want every good shop and restaurant here to have a proper online presence.</h3>
                 <h3 className="text-gray-700 text-[16.95px] pt-[12px]">Prefer to talk? WhatsApp is fastest, and I'm happy to meet in person too.</h3>
             </div>
 
+            <div className="flex flex-col items-center px-auto py-auto bg-indigo-700 text-white w-[937px] h-[250px] mt-[100px] rounded-[25px] ">
+                <h1 className="font-bold text-[37px] pt-[42px]">Ready to see your website?</h1>
+                <h3 className="text-[16px] pt-[10px]">Your free homepage mockup is one message away.</h3>
 
-
-
-
-
-
-
-            <div>
-                <h1>Ready to see your website?</h1>
-                <h3>Your free homepage mockup is one message away.</h3>
-
-                <button>Chat on WhatsApp</button>
+                <button className="bg-yellow-400 px-6 py-3.75 mt-[25px] text-black font-medium rounded-[100px] ">Chat on WhatsApp</button>
             </div>
 
-            <div>
-                <h3>Beacon Web Studio · 9961313991 · webmav07@gmail.com</h3>
-            </div>
+            <h3 className="text-center py-[40px] pt-[80px] text-[14px] text-gray-600 ">Beacon Web Studio · 9961313991 · webmav07@gmail.com</h3>
         </div>
     )
 }
