@@ -23,7 +23,6 @@ export default function PackagesPage() {
 
             </div>
 
-
             <ul className="flex pb-[64px] gap-[15px]">
                 <li className="text-gray-600 ">
                     <span className="text-center text-[85px] text-yellow-400 h-[2px]">.</span> <span className="text-black font-bold">Hosting</span> handled
@@ -42,72 +41,167 @@ export default function PackagesPage() {
                 </li>
             </ul>
 
+            <div className="flex flex-col items-center mx-auto">
+                <h1 className="text-[38px] font-bold text-gray-700 pb-[10px] ">Pick the package that fits</h1>
+                <h2 className="text-[16px] text-gray-700 max-w-[500px] text-center">One-time prices. Domain and hosting for year 1 are included in every package.</h2>
 
+                <div className="flex pt-[24px] gap-[20px]">
+                    <div className="flex flex-col border border-gray-200 rounded-[28px] grow-0 w-[300px] px-[25px] py-[25px] min-h-[625px] ">
+                        <h1 className="text-[24px] font-bold text-gray-700 ">Launch</h1>
+                        <h2 className="text-[14px] text-gray-600 pt-[6px] ">Get found online</h2>
+                        <h1 className="font-bold text-gray-700 text-[41px] pt-[6px] ">₹3,999</h1>
+                        <h3 className="text-gray-600 text-[13px] ">one-time</h3>
 
+                        <ul className="pt-[21px] ">
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">1-page website</h1>
+                            </li>
 
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">WhatsApp, phone & email buttons</h1>
+                            </li>
 
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">Domain & hosting for year 1</h1>
+                            </li>
 
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">1 round of changes after launch (up to 5 text or photo edits within 7 days)</h1>
+                            </li>
 
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">Free homepage mockup</h1>
+                            </li>
 
-            <div>
-                <h1>Pick the package that fits</h1>
-                <h2>One-time prices. Domain and hosting for year 1 are included in every package.</h2>
-
-                <div>
-                    <div>
-                        <h1>Launch</h1>
-                        <h2>Get found online</h2>
-                        <h1>₹3,999</h1>
-                        <h3>one-time</h3>
-
-                        <ul>
-                            <li>1-page website</li>
-                            <li>WhatsApp, phone & email buttons</li>
-                            <li>Domain & hosting for year 1</li>
-                            <li>1 round of changes after launch (up to 5 text or photo edits within 7 days)</li>
-                            <li>Free homepage mockup</li>
                         </ul>
 
-                        <button>Choose Launch</button>
+                        <button className="flex-end mt-auto border-[2px] border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Launch</button>
                     </div>
                     
-                    <div>
-                        <h2>MOST POPULAR</h2>
+                    <div className="flex flex-col border border-gray-200 rounded-[28px] grow-0 w-[300px] px-[25px] py-[25px] min-h-[625px] ">
+                        {/* <h2>MOST POPULAR</h2> */}
 
-                        <h1>Grow</h1>
-                        <h2>Get customers ordering</h2>
-                        <h1>₹7,499</h1>
-                        <h3>one-time</h3>
+                        <h1 className="text-[24px] font-bold text-gray-700 ">Grow</h1>
+                        <h2 className="text-[14px] text-gray-600 pt-[6px] ">Get customers ordering</h2>
+                        <h1 className="font-bold text-gray-700 text-[41px] pt-[6px] ">₹7,499</h1>
+                        <h3 className="text-gray-600 text-[13px] ">one-time</h3>
 
-                        <ul>
-                            <li>Everything in Launch, plus:</li>
-                            <li>Up to 3 pages</li>
-                            <li>Online order taking</li>
-                            <li>Contact form that sends to your email</li>
-                            <li>Google Maps location</li>
-                            <li>Basic photo gallery</li>
-                            <li>2 rounds of changes after launch</li>
+                        <ul className="pt-[21px] ">
+                            <li className="flex py-[7.5px] justify-center my-auto font-bold text-[14.5px] text-indigo-700">
+                                Everything in Launch, plus:
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">Up to 3 pages</h1>
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">Online order taking</h1>
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">Contact form that sends to your email</h1>
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">Google Maps location</h1>
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">Basic photo gallery</h1>
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">2 rounds of changes after launch</h1>
+                            </li>
+
                         </ul>
 
-                        <button>Choose Grow</button>
+                        <button className="flex-end mt-auto border-[2px] border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Grow</button>
                     </div>
 
-                    <div>
-                        <h1>Thrive</h1>
-                        <h2>The full service</h2>
-                        <h1>₹11,999</h1>
-                        <h3>one-time</h3>
+                    <div className="flex flex-col border border-gray-200 rounded-[28px] grow-0 w-[300px] px-[25px] py-[25px] min-h-[625px] ">
+                        <h1 className="text-[24px] font-bold text-gray-700 ">Thrive</h1>
+                        <h2 className="text-[14px] text-gray-600 pt-[6px] ">The full service</h2>
+                        <h1 className="font-bold text-gray-700 text-[41px] pt-[6px] ">₹11,999</h1>
+                        <h3 className="text-gray-600 text-[13px] ">one-time</h3>
 
-                        <ul>
-                            <li>Everything in Grow, plus:</li>
-                            <li>Full photo gallery</li>
-                            <li>Printable QR code linking to your site</li>
-                            <li>WhatsApp “Order now” button with a pre-filled message</li>
-                            <li>Google Business listing setup help</li>
-                            <li>1 month of free updates after launch</li>
+                        <ul className="pt-[21px] ">
+                            <li className="flex py-[7.5px] justify-center my-auto font-bold text-[14.5px] text-indigo-700">
+                                Everything in Grow, plus:
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">Full photo gallery</h1>
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">Printable QR code linking to your site</h1>
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">WhatsApp “Order now” button with a pre-filled message</h1>
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">Google Business listing setup help</h1>
+                            </li>
+
+                            <li className="flex py-[7.5px] items-start ">
+                                <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
+                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                </svg> 
+                                <h1 className="text-[14.5px] px-[7.5px]">1 month of free updates after launch</h1>
+                            </li>
+
                         </ul>
 
-                        <button>Choose Thrive</button>
+                        <button className="flex-end mt-auto border-[2px] border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Thrive</button>
                     </div>
                 </div>
 
