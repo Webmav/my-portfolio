@@ -94,7 +94,7 @@ export default function ServicesPage() {
                 <h1 className="text-[16px] md:text-[40px] text-white ">Start with a free homepage mockup</h1>
 
                 <h3 className="text-[14px] md:text-[20px] bg-white hover:bg-gray-100 px-[12px] md:px-[32px] py-[8px] md:py-[12px] rounded-[.75rem] md:rounded-[.6rem] text-indigo-800 hover:text-indigo-500 hover:border ">
-                    <a href="https://wa.me//971583070144?text=Hi, I'd like a free mockup">
+                    <a href="https://wa.me//919961313991?text=Hi, I'd like a free mockup">
                         Message me on WhatsApp
                     </a>
                 </h3>

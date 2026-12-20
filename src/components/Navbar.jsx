@@ -98,7 +98,7 @@ export default function Navbar() {
             </ul>
 
                 <a 
-                    href="https://wa.me//971583070144?text=Hi, I'd like a free mockup"
+                    href="https://wa.me//919961313991?text=Hi, I'd like a free mockup"
                     className="rounded-[100vw] px-[40px] py-[10.25px] bg-indigo-600 active:bg-indigo-900 text-white active:text-gray-300 max-md:hidden"
                 >
                             WhatsApp

@@ -60,7 +60,7 @@ export default function Footer() {
                         </svg>
                     </NavLink>
 
-                    <NavLink to="https://wa.me//971583070144?text=Hi, I'd like to work with you!">
+                    <NavLink to="https://wa.me//919961313991?text=Hi, I'd like to work with you!">
                         <svg className="icon | h-[13.33px] md:h-[30px] w-[13.33px] md:w-[30px] hover:bg-blue-800 rounded">
                         <use xlinkHref="/img/social-icon-s.svg#whatsapp-svgrepo-com"></use>
                         </svg>

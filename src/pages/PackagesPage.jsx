@@ -1,5 +1,3 @@
-import TempOffer from "../components/packagespage-components/TempOffer"
-
 export default function PackagesPage() {
     return(
         <div className="flex flex-col items-center mx-auto max-w-[970px] md:max-w-[970px] min-h-[562.5px] md:min-h-[450px] bg-white">
@@ -8,17 +6,19 @@ export default function PackagesPage() {
                 <h3 className="text-[18px] max-w-[600px] pt-[10px] py-[20px] text-gray-600">Simple, fast websites for restaurants and shops – with online orders, a contact button that opens WhatsApp, and hosting taken care of.</h3>
 
                 <div className="flex gap-[15px] ">
-                    <button
-                        className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] "
+                    <a
+                        href="https://wa.me//919961313991?text=Hi, I'd like a free mockup"
+                        className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] hover:bg-indigo-700 hover:text-white"
                     >
                         Get my free mockup
-                    </button>
+                    </a>
 
-                    <button
-                        className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] "
+                    <a
+                        className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] hover:bg-indigo-700 hover:text-white"
+                        href="#packages"
                     >
                         See packages
-                    </button>
+                    </a>
                 </div>
 
             </div>
@@ -41,7 +41,7 @@ export default function PackagesPage() {
                 </li>
             </ul>
 
-            <div className="flex flex-col items-center">
+            <div id="packages" className="flex flex-col items-center">
                 <h1 className="text-[38px] font-bold text-gray-700 pb-[10px] ">Pick the package that fits</h1>
                 <h2 className="text-[16px] text-gray-700 max-w-[500px] text-center">One-time prices. Domain and hosting for year 1 are included in every package.</h2>
 
