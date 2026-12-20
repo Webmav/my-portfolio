@@ -46,7 +46,7 @@ export default function Hero() {
 
             <div 
                 id='md-hero-photo' 
-                className="justify-center mx-auto"
+                className="justify-center mx-auto pl-[100px]"
             >
                 <img 
                     className='max-md:hidden max-w-[325px] max-h-[325px]' 
@@ -55,30 +55,30 @@ export default function Hero() {
                 />
             </div>
 
-            <div id='social-icons' className='flex gap-[10px] md:gap-[15px] mbs-[12.5px] md:mbs-[45px] justify-center'> 
+            <div id='social-icons' className='flex gap-[10px] md:gap-[15px] mbs-[12.5px] md:mbs-[45px] justify-center md:pl-[100px]'> 
                     <NavLink to="https://wa.me//971583070144?text=Hi, I'd like to work with you!">
-                        <svg className="icon | h-[13.33px] md:h-[30px] w-[13.33px] md:w-[30px] hover:bg-blue-800 rounded">
+                        <svg className="icon | h-[13.33px] hover:h-[15px] md:h-[30px] md:hover:h-[31px] w-[13.33px] hover:w-[15px] md:w-[30px] md:hover:w-[31px] rounded">
                             <use xlinkHref="/img/social-icon-s.svg#whatsapp-svgrepo-com"></use>
                         </svg>
                     </NavLink>
                     
                     <NavLink to="https://github.com/Webmav">
-                        <svg className="icon | h-[13.33px] md:h-[30px] w-[13.33px] md:w-[30px] hover:bg-blue-800 rounded">
+                        <svg className="icon | h-[13.33px] hover:h-[15px] md:h-[30px] md:hover:h-[31px] w-[13.33px] hover:w-[15px] md:w-[30px] md:hover:w-[31px] rounded">
                             <use xlinkHref="/img/social-icon-s.svg#github-svgrepo-com"></use>
                         </svg>
                     </NavLink>
                     
                     <NavLink to="https://www.linkedin.com/in/munawaraliv">
-                        <svg className="icon | h-[13.33px] md:h-[30px] w-[13.33px] md:w-[30px] hover:bg-blue-800 rounded">
+                        <svg className="icon | h-[13.33px] hover:h-[15px] md:h-[30px] md:hover:h-[31px] w-[13.33px] hover:w-[15px] md:w-[30px] md:hover:w-[31px] rounded">
                             <use xlinkHref="/img/social-icon-s.svg#linkedin-svgrepo-com"></use>
                         </svg>
                     </NavLink>
 
-                    <NavLink to="https://mail.google.com/mail/u/0/#inbox">
-                        <svg className="icon | h-[13.33px] md:h-[30px] w-[13.33px] md:w-[30px] hover:bg-blue-800 rounded">
+                    <a href="mailto:webmav07@gmail.com">
+                        <svg className="icon | h-[13.33px] hover:h-[15px] md:h-[30px] md:hover:h-[31px] w-[13.33px] hover:w-[15px] md:w-[30px] md:hover:w-[31px] rounded">
                             <use xlinkHref="/img/social-icon-s.svg#gmail-svgrepo-com"></use>
                         </svg>
-                    </NavLink>
+                    </a>
 
 
             </div>

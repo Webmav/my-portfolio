@@ -18,7 +18,7 @@ export default function Navbar() {
     }
 
     return(
-        <nav className='flex justify-between w-full h-[60px]'>
+        <nav className='flex justify-between items-center w-full h-[60px] px-5'>
             <NavLink 
                 className={LinkClass}
                 to="/"> 
@@ -34,7 +34,7 @@ export default function Navbar() {
                     className={LinkClass}
                     to="/">
                     <li 
-                        className='md:text-[20px] md:text-white active:text-gray-300' 
+                        className='md:text-[16px] md:text-white active:text-gray-300' 
                         onClick={menuButton}
                     >
                             Home
@@ -45,7 +45,7 @@ export default function Navbar() {
                     className={LinkClass}
                     to="/about">
                     <li 
-                        className='md:text-[20px] md:text-white active:text-gray-300' 
+                        className='md:text-[16px] md:text-white active:text-gray-300' 
                         onClick={menuButton}
                     >
                             About
@@ -56,7 +56,7 @@ export default function Navbar() {
                     className={LinkClass}
                     to="/services">
                     <li 
-                        className='md:text-[20px] md:text-white active:text-gray-300' 
+                        className='md:text-[16px] md:text-white active:text-gray-300' 
                         onClick={menuButton}
                     >
                             Services
@@ -67,7 +67,7 @@ export default function Navbar() {
                     className={LinkClass}
                     to="/projects">
                     <li 
-                        className='md:text-[20px] md:text-white active:text-gray-300' 
+                        className='md:text-[16px] md:text-white active:text-gray-300' 
                         onClick={menuButton}
                     >
                             Projects
@@ -78,7 +78,7 @@ export default function Navbar() {
                     className={LinkClass}
                     to="/packages">
                     <li 
-                        className='md:text-[20px] md:text-white active:text-gray-300' 
+                        className='md:text-[16px] md:text-white active:text-gray-300' 
                         onClick={menuButton}
                     >
                             Packages
@@ -89,7 +89,7 @@ export default function Navbar() {
                     className={LinkClass}
                     to="/contact">
                     <li 
-                        className='md:text-[20px] md:text-white active:text-gray-300' 
+                        className='md:text-[16px] md:text-white active:text-gray-300' 
                         onClick={menuButton}
                     >
                             Contact
@@ -101,7 +101,7 @@ export default function Navbar() {
                     href="https://wa.me//971583070144?text=Hi, I'd like a free mockup"
                     className="rounded-[100vw] px-[40px] py-[10.25px] bg-indigo-600 active:bg-indigo-900 text-white active:text-gray-300 max-md:hidden"
                 >
-                            Contact me
+                            WhatsApp
                 </a>
 
             <div className='md:hidden'>
