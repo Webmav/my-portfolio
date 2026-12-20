@@ -38,13 +38,13 @@ export default function ProjectCard( {projectNumber} ) {
                             to={ projects[projectNumber].liveLink }
                             className="grid"
                         >
-                            <p className='hover:text-gray-600 active:text-gray-800'>View Site</p>
+                            <p className='hover:text-gray-600 focus:text-gray-600 active:text-gray-800'>View Site</p>
                         </NavLink>
                         <NavLink
                             to={ projects[projectNumber].githubLink}
                             className="grid"
                         >
-                            <p className='hover:text-gray-600 active:text-gray-800'>View Github</p>
+                            <p className='hover:text-gray-600 focus:text-gray-600 active:text-gray-800'>View Github</p>
                         </NavLink>
                     </div>
                 </div>

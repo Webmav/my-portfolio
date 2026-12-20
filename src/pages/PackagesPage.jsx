@@ -8,13 +8,13 @@ export default function PackagesPage() {
                 <div className="flex gap-[11px] md:gap-[15px] max-md:pt-[1px]">
                     <a
                         href="https://wa.me//919961313991?text=Hi, I'd like a free mockup"
-                        className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-4 md:px-5.5 py-3 rounded-[100dvw] text-[17px] hover:bg-indigo-700 active:bg-indigo-800 hover:text-white active:text-white"
+                        className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-4 md:px-5.5 py-3 rounded-[100dvw] text-[17px] hover:bg-indigo-700 focus:bg-indigo-700 active:bg-indigo-800 hover:text-white focus:text-white active:text-white"
                     >
                         Get my free mockup
                     </a>
 
                     <a
-                        className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-4 md:px-5.5 py-3 rounded-[100dvw] text-[17px] hover:bg-indigo-700 active:bg-indigo-800 hover:text-white active:text-white"
+                        className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-4 md:px-5.5 py-3 rounded-[100dvw] text-[17px] hover:bg-indigo-700 focus:bg-indigo-700 active:bg-indigo-800 hover:text-white focus:text-white active:text-white"
                         href="#packages"
                     >
                         See packages
@@ -46,7 +46,7 @@ export default function PackagesPage() {
                 <h2 className="text-[16px] text-gray-700 max-w-[350px] md:max-w-[500px] text-center">One-time prices. Domain and hosting for year 1 are included in every package.</h2>
 
                 <div className="flex max-md:flex-col pt-[24px] gap-[20px]">
-                    <div className="flex flex-col border hover:border-2 hover:border-indigo-800 border-gray-200 rounded-[28px] grow-0 w-[350px] px-[25px] py-[25px] h-[550px] md:h-[565px] ">
+                    <div className="flex flex-col border hover:border-2 focus:border-2  activehover:border-indigo-800 focus:border-indigo-800 border-gray-200 rounded-[28px] grow-0 w-[350px] px-[25px] py-[25px] h-[550px] md:h-[565px] ">
                         <h1 className="text-[24px] font-bold text-gray-700 ">Launch</h1>
                         <h2 className="text-[14px] text-gray-600 pt-[6px] ">Get found online</h2>
                         <h1 className="font-bold text-gray-700 text-[41px] pt-[6px] ">₹3,999</h1>
@@ -90,10 +90,10 @@ export default function PackagesPage() {
 
                         </ul>
 
-                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-900 hover:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Launch</button>
+                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 focus:bg-indigo-800 active:bg-indigo-900 hover:text-white focus:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Launch</button>
                     </div>
                     
-                    <div className="flex flex-col border hover:border-2 hover:border-indigo-800 border-gray-200 rounded-[28px] grow-0 w-[350px] px-[25px] py-[25px] h-[550px] md:h-[565px] ">
+                    <div className="flex flex-col border hover:border-2 focus:border-2 hover:border-indigo-800 focus:border-indigo-800 border-gray-200 rounded-[28px] grow-0 w-[350px] px-[25px] py-[25px] h-[550px] md:h-[565px] ">
                         {/* <h2>MOST POPULAR</h2> */}
 
                         <h1 className="text-[24px] font-bold text-gray-700 ">Grow</h1>
@@ -150,10 +150,10 @@ export default function PackagesPage() {
 
                         </ul>
 
-                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-900 hover:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Grow</button>
+                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 focus:bg-indigo-800 active:bg-indigo-900 hover:text-white focus:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Grow</button>
                     </div>
 
-                    <div className="flex flex-col border hover:border-2 hover:border-indigo-800 border-gray-200 rounded-[28px] grow-0 w-[350px] px-[25px] py-[25px] h-[550px] md:h-[565px] ">
+                    <div className="flex flex-col border hover:border-2 focus:border-2 hover:border-indigo-800 active:border-indigo-800 border-gray-200 rounded-[28px] grow-0 w-[350px] px-[25px] py-[25px] h-[550px] md:h-[565px] ">
                         <h1 className="text-[24px] font-bold text-gray-700 ">Thrive</h1>
                         <h2 className="text-[14px] text-gray-600 pt-[6px] ">The full service</h2>
                         <h1 className="font-bold text-gray-700 text-[41px] pt-[6px] ">₹11,999</h1>
@@ -201,7 +201,7 @@ export default function PackagesPage() {
 
                         </ul>
 
-                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-900 hover:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Thrive</button>
+                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 focus:border-indigo-800 active:bg-indigo-900 focus:text-white hover:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Thrive</button>
                     </div>
                 </div>
             </div>

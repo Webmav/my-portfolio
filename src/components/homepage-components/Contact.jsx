@@ -74,7 +74,7 @@ export default function Contact() {
             <p className="text-[10.5px] md:text-[21px] mbs-[20px] md:mbs-[34px] text-gray-600">
                 Prefer WhatsApp?{" "}
                 <a
-                    className="underline hover:text-gray-900"
+                    className="underline hover:text-gray-900 focus:text-gray-900"
                     href="https://wa.me//971583070144?text=Hi, I'd like a free mockup"
                 >
                     Message me for your free mockup.
