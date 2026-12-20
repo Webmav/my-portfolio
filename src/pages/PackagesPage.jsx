@@ -204,49 +204,72 @@ export default function PackagesPage() {
                         <button className="flex-end mt-auto border-[2px] border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Thrive</button>
                     </div>
                 </div>
+            </div>
 
 
+            <div className="flex pt-[20px] gap-[16px]">
+                <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
+                    <h1 className="text-[14px] ">
+                        <span className="font-bold text-[22px] ">₹500</span>/month
+                    </h1>
 
+                    <h2 className="text-[13.5px] leading-[24px] text-gray-500">
+                        <span className="font-bold">Care Basic</span> (optional): up to 3 small updates a month, quick fixes, WhatsApp replies within 2 working days.
+                    </h2>
+                </div>
 
-                <div className="flex pt-[20px] gap-[16px]">
-                    <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
-                        <h1 className="text-[14px] ">
-                            <span className="font-bold text-[22px] ">₹500</span>/month
-                        </h1>
+                <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
+                    <h1 className="text-[14px] ">
+                        <span className="font-bold text-[22px] ">₹1,500</span>/month
+                    </h1>
 
-                        <h2 className="text-[13.5px] leading-[24px] text-gray-500">
-                            <span className="font-bold">Care Basic</span> (optional): up to 3 small updates a month, quick fixes, WhatsApp replies within 2 working days.
-                        </h2>
+                    <h2 className="text-[13.5px] leading-[24px] text-gray-500">
+                        <span className="font-bold">Care Plus</span> (optional): up to 10 updates a month incl. menu and offers, fixes, site health checks, priority replies.
+                    </h2>
+                </div>
+
+                <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
+                    <h1 className="text-[14px] ">
+                        <span className="font-bold text-[22px] ">₹1,999</span>/year
+                    </h1>
+
+                    <h2 className="text-[13.5px] leading-[24px] text-gray-500">
+                        Flat yearly renewal for domain & hosting, from year 2. Year 1 is included.
+                    </h2>
+                </div>
+
+                <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
+                    <h1 className="text-[14px] ">
+                        <span className="font-bold text-[22px] ">₹0</span>
+                    </h1>
+
+                    <h2 className="text-[13.5px] leading-[24px] text-gray-500">
+                        Homepage mockup, sent within two weeks. See it first, then pick a package.
+                    </h2>
+                </div>
+            </div>
+
+            <div className="flex flex-col items-center pt-[100px]">
+                <h1 className="text-[37.5px] font-bold text-gray-700">How it works</h1>
+                <h2 className="text-[16px] pt-[10px] text-gray-600">Three steps, and WhatsApp is all you need.</h2>
+
+                <div className="flex gap-[32px] pt-[38px]">
+                    <div className="w-[292px]">
+                       <h1 className="rounded-[10px] text-white font-bold text-center w-[35px] h-[35px] px-1 py-1 bg-indigo-600">1</h1>             
+                       <h2 className="font-bold pt-3 text-[17.5px]">Message me</h2>
+                       <h3 className="text-[15px] text-gray-700 pt-1.5 ">Tell me about your shop or restaurant on WhatsApp.</h3>
                     </div>
 
-                    <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
-                        <h1 className="text-[14px] ">
-                            <span className="font-bold text-[22px] ">₹1,500</span>/month
-                        </h1>
-
-                        <h2 className="text-[13.5px] leading-[24px] text-gray-500">
-                            <span className="font-bold">Care Plus</span> (optional): up to 10 updates a month incl. menu and offers, fixes, site health checks, priority replies.
-                        </h2>
+                    <div className="w-[292px]">
+                        <h1 className="rounded-[10px] text-white font-bold text-center w-[35px] h-[35px] px-1 py-1 bg-indigo-600">2</h1>
+                        <h2 className="font-bold pt-3 text-[17.5px]">See your mockup</h2>
+                        <h3 className="text-[15px] text-gray-700 pt-1.5 ">A free homepage design within two weeks.</h3>
                     </div>
 
-                    <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
-                        <h1 className="text-[14px] ">
-                            <span className="font-bold text-[22px] ">₹1,999</span>/year
-                        </h1>
-
-                        <h2 className="text-[13.5px] leading-[24px] text-gray-500">
-                            Flat yearly renewal for domain & hosting, from year 2. Year 1 is included.
-                        </h2>
-                    </div>
-
-                    <div className="bg-amber-100 w-[223px] px-6 py-6 rounded-[25px] ">
-                        <h1 className="text-[14px] ">
-                            <span className="font-bold text-[22px] ">₹0</span>
-                        </h1>
-
-                        <h2 className="text-[13.5px] leading-[24px] text-gray-500">
-                            Homepage mockup, sent within two weeks. See it first, then pick a package.
-                        </h2>
+                    <div className="w-[292px]">
+                        <h1 className="rounded-[10px] text-white font-bold text-center w-[35px] h-[35px] px-1 py-1 bg-indigo-600">3</h1>
+                        <h2 className="font-bold pt-3 text-[17.5px]">Pick & go live</h2>
+                        <h3 className="text-[15px] text-gray-700 pt-1.5 ">Choose a package. We design, build and test your site, then it goes live.</h3>
                     </div>
                 </div>
             </div>
@@ -256,32 +279,8 @@ export default function PackagesPage() {
 
 
 
-            <div>
-                <h1>How it works</h1>
-                <h2>Three steps, and WhatsApp is all you need.</h2>
 
-                <div>
-                    <div>
-                       <h1>1</h1>             
-                       <h2>Message me</h2>
-                       <h3>Tell me about your shop or restaurant on WhatsApp.</h3>
-                    </div>
-
-                    <div>
-                        <h1>2</h1>
-                        <h2>See your mockup</h2>
-                        <h3>A free homepage design within two weeks.</h3>
-                    </div>
-
-                    <div>
-                        <h1>3</h1>
-                        <h2>Pick & go live</h2>
-                        <h3>Choose a package. We design, build and test your site, then it goes live.</h3>
-                    </div>
-                </div>
-            </div>
-
-            <div>
+            <div className="pt-[150px] ">
                 <h1>Built in Kerala, for Kerala</h1>
                 <h3>Beacon Web Studio helps local businesses get found and grow. Kerala is home, and I want every good shop and restaurant here to have a proper online presence.</h3>
                 <h3>Prefer to talk? WhatsApp is fastest, and I'm happy to meet in person too.</h3>
