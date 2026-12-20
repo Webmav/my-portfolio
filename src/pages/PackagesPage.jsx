@@ -90,7 +90,7 @@ export default function PackagesPage() {
 
                         </ul>
 
-                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 focus:bg-indigo-800 active:bg-indigo-900 hover:text-white focus:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Launch</button>
+                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-800 hover:text-white active:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Launch</button>
                     </div>
                     
                     <div className="flex flex-col border-2 hover:border-indigo-800 active:border-indigo-800 border-gray-200 rounded-[28px] grow-0 w-[350px] px-[25px] py-[25px] h-[550px] md:h-[565px] ">
@@ -150,7 +150,7 @@ export default function PackagesPage() {
 
                         </ul>
 
-                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 focus:bg-indigo-800 active:bg-indigo-900 hover:text-white focus:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Grow</button>
+                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-800 hover:text-white active:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Grow</button>
                     </div>
 
                     <div className="flex flex-col border-2 hover:border-indigo-800 active:border-indigo-800 border-gray-200 rounded-[28px] grow-0 w-[350px] px-[25px] py-[25px] h-[550px] md:h-[565px] ">
@@ -201,7 +201,7 @@ export default function PackagesPage() {
 
                         </ul>
 
-                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 focus:border-indigo-800 active:bg-indigo-900 focus:text-white hover:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Thrive</button>
+                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-800 hover:text-white active:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Thrive</button>
                     </div>
                 </div>
             </div>
