@@ -176,7 +176,7 @@ nav ul {
 
 #hero {
     grid-template-areas:
-        'hi md-hero-photo'
+        'hi hello'
         'hero-heading md-hero-photo'
         'hero-para md-hero-photo'
         'hero-para-2 social-icons'
