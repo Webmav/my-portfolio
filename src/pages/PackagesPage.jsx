@@ -56,42 +56,48 @@ export default function PackagesPage() {
                         <ul className="pt-[21px] ">
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">1-page website</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">WhatsApp, phone & email buttons</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">Domain & hosting for year 1</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">1 round of changes after launch (up to 5 text or photo edits within 7 days)</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">Free homepage mockup</h1>
                             </li>
 
                         </ul>
 
-                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-800 hover:text-white active:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Launch</button>
+                        <a 
+                            target="_blank"
+                            href="https://rzp.io/rzp/REZqBjAt"
+                            className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-800 hover:text-white active:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] "
+                        >
+                            Choose Launch
+                        </a>
                     </div>
                     
                     <div className="flex flex-col border-2 hover:border-indigo-800 active:border-indigo-800 border-gray-200 rounded-[28px] grow-0 w-[350px] px-[25px] py-[25px] h-[550px] md:h-[565px] ">
@@ -109,49 +115,55 @@ export default function PackagesPage() {
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">Up to 3 pages</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">Online order taking</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">Contact form that sends to your email</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">Google Maps location</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">Basic photo gallery</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">2 rounds of changes after launch</h1>
                             </li>
 
                         </ul>
 
-                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-800 hover:text-white active:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Grow</button>
+                        <a 
+                            target="_blank"
+                            href="https://rzp.io/rzp/wSN7aRrP"
+                            className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-800 hover:text-white active:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] "
+                        >
+                            Choose Grow
+                        </a>
                     </div>
 
                     <div className="flex flex-col border-2 hover:border-indigo-800 active:border-indigo-800 border-gray-200 rounded-[28px] grow-0 w-[350px] px-[25px] py-[25px] h-[550px] md:h-[565px] ">
@@ -167,42 +179,48 @@ export default function PackagesPage() {
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">Full photo gallery</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">Printable QR code linking to your site</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">WhatsApp “Order now” button with a pre-filled message</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">Google Business listing setup help</h1>
                             </li>
 
                             <li className="flex py-[7.5px] items-start ">
                                 <svg className="icon | w-[20px] h-[20px] shrink-0 text-indigo-700 text-bold">
-                                    <use xlinkHref="public/img/check.svg#check"></use>
+                                    <use xlinkHref="/img/check.svg#check"></use>
                                 </svg> 
                                 <h1 className="text-[15px] px-[7.5px]">1 month of free updates after launch</h1>
                             </li>
 
                         </ul>
 
-                        <button className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-800 hover:text-white active:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] ">Choose Thrive</button>
+                        <a 
+                            target="_blank"
+                            href="https://rzp.io/rzp/xQ6I4Ko"
+                            className="flex-end mt-auto border-[2px] hover:bg-indigo-800 active:bg-indigo-800 hover:text-white active:text-white hover:cursor-pointer border-indigo-700 text-indigo-700 font-medium px-5.5 py-3 rounded-[100dvw] text-[17px] "
+                        >
+                            Choose Thrive
+                        </a>
                     </div>
                 </div>
             </div>
