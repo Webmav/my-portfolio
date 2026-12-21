@@ -7,6 +7,7 @@ export default function PackagesPage() {
 
                 <div className="flex gap-[11px] md:gap-[15px] max-md:pt-[1px]">
                     <a
+                        target="_blank"
                         href="https://wa.me//919961313991?text=Hi, I'd like a free mockup"
                         className="border-[2px] border-indigo-700 text-indigo-700 font-medium px-4 md:px-5.5 py-3 rounded-[100dvw] text-[17px] hover:bg-indigo-700 focus:bg-indigo-700 active:bg-indigo-800 hover:text-white focus:text-white active:text-white"
                     >
@@ -285,6 +286,7 @@ export default function PackagesPage() {
                 <h3 className="text-[18px] md:text-[16px] pt-[5px] md:pt-[10px]">Your free homepage mockup is one message away.</h3>
 
                 <a 
+                    target="_blank"
                     href="https://wa.me//919961313991?text=Hi, I'd like a free mockup"
                     className="bg-yellow-400 active:bg-yellow-500 px-6 py-3.5 md:py-3.5 mt-[20px] md:mt-[25px] text-black font-medium rounded-[100px] hover:cursor-pointer"
                 >

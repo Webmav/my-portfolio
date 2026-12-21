@@ -65,7 +65,7 @@ export default function Contact() {
                 />
                 <button 
                     onClick={send}
-                    className="rounded-[100vw] w-[51px] md:w-[75px] h-[20px] md:h-[30px] max-md:mbs-[10px] bg-indigo-600 active:bg-indigo-900 text-white active:text-gray-300"
+                    className="rounded-[100vw] w-[51px] md:w-[75px] h-[20px] md:h-[30px] max-md:mbs-[10px] bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-700 text-white active:text-gray-300"
                 >
                     <p className="flex justify-center items-center px-[15px] md:px-[23px] py-[3.5px] md:py-[5.5px] fs-225 md:fs-350">Send</p>
                 </button>
@@ -74,7 +74,8 @@ export default function Contact() {
             <p className="text-[10.5px] md:text-[21px] mbs-[20px] md:mbs-[34px] text-gray-600">
                 Prefer WhatsApp?{" "}
                 <a
-                    className="underline hover:text-gray-900 focus:text-gray-900"
+                    target="_blank"
+                    className="underline hover:text-gray-900 active:text-gray-900"
                     href="https://wa.me//971583070144?text=Hi, I'd like a free mockup"
                 >
                     Message me for your free mockup.

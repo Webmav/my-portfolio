@@ -93,8 +93,8 @@ export default function ServicesPage() {
             <div className="flex flex-col gap-[15px] md:gap-[20px] rounded-[1.5rem] bg-indigo-600 justify-center items-center max-md:mt-[25px] mt-[75px] py-[25px] md:py-[65px] ">
                 <h1 className="text-[16px] md:text-[40px] text-white ">Start with a free homepage mockup</h1>
 
-                <h3 className="text-[14px] md:text-[20px] bg-white hover:bg-gray-100 focus:bg-gray-100 px-[12px] md:px-[32px] py-[8px] md:py-[12px] rounded-[.75rem] md:rounded-[.6rem] text-indigo-800 hover:text-indigo-500 focus:text-indigo-500 hover:border focus:border ">
-                    <a href="https://wa.me//919961313991?text=Hi, I'd like a free mockup">
+                <h3 className="text-[14px] md:text-[20px] bg-white hover:bg-gray-100 active:bg-gray-100 px-[12px] md:px-[32px] py-[8px] rounded-[.75rem] md:rounded-[.6rem] text-indigo-800 hover:text-indigo-500 active:text-indigo-500 hover:border active:border ">
+                    <a href="https://wa.me//919961313991?text=Hi, I'd like a free mockup" target="_blank">
                         Message me on WhatsApp
                     </a>
                 </h3>

@@ -47,6 +47,4 @@ export default function App() {
   ) 
 }
 
-
-//All hover to focus
-//_blank to all href
+//alert to toast

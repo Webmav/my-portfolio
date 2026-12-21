@@ -14,6 +14,7 @@ export default function ProjectCard( {projectNumber} ) {
                 <div className="max-md:flex max-md:justify-center">
                     <div className="max-md:flex max-md:justify-center max-md:w-[210px] shadow-[0_0.125rem_20rem_-2.75rem_gray] rounded-[7.5px] px-1 py-3">
                         <NavLink
+                            target="_blank"
                             to={ projects[projectNumber].liveLink }
                             className="md:grid md:object-contain"
                         >
