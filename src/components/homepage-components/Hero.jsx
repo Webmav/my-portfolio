@@ -38,19 +38,19 @@ export default function Hero() {
                 onLoad={() => {setHeroImageLoaded(true)}}
             />
 
-            <h1 
+            <div 
                 id='hero-heading' 
                 className="text-[16px] md:text-[24px] max-md:text-center md:text-start max-md:mbs-[26.5px] text-gray-600 flex items-center"
             >
                 <h1>Hi, I am <b className="text-[17px] md:text-[25px] text-black">Munawar Ali</b></h1>
-            </h1>
+            </div>
 
-            <p 
+            <div 
                 id='hero-para' 
                 className="md:text-[24px] max-md:text-center md:text-start max-md:mbs-[15px] text-gray-600"
             >
                 <p className='md:pt-[50px] '>A web designer, developer, and student at Farook College, Calicut.</p>
-            </p>
+            </div>
 
             <p 
                 id='hero-para-2' 
