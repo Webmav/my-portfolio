@@ -305,7 +305,7 @@ export default function PackagesPage() {
 
                 <a 
                     target="_blank"
-                    href="https://wa.me//919961313991?text=Hi, I'd like a free mockup"
+                    href="https://wa.me//919961313991?text=Hi, I'd like to know more about your offers."
                     className="bg-yellow-400 active:bg-yellow-500 px-6 py-3.5 md:py-3.5 mt-[20px] md:mt-[25px] text-black font-medium rounded-[100px] hover:cursor-pointer"
                 >
                     Chat on WhatsApp
