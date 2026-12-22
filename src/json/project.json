@@ -5,7 +5,7 @@
                 "title" : "Fine Food",
                 "category" : "Local Website",
                 "imgSrc" : "/img/fine_food_portrait_showcase.svg",
-                "webImgSrc" : "/img/fine_food_cover_banner.svg",
+                "webImgSrc" : "/img/fine_food_cover_landscape.svg",
                 "liveLink": "https://local-business-react.vercel.app/",
                 "githubLink": "https://github.com/Webmav/local-business-react.git",
                 "description" : "A modern restaurant website where customers can browse the menu, place orders online, and reach out instantly via WhatsApp, phone, or email."
